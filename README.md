@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @KaridoDEV
 - 💻 I’m interested in Programming, Game Devoloping and 3D Modelling.
-- 🌱 I’m currently C# (No Projects will be Released until i say).
+- 🌱 I’m currently C# (Working on a Game in my free time called "Cinderpost" which is a JRPG about lanterns).
 - 🪴 I’m currently focusing getting better on 3D modelling as such creating Low and high Poly creations
 - ✨ I’m looking to collaborate 強力な Kyōryokuna.
 - 📗 Pronouns: He/him
